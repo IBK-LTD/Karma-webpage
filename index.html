@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Karma</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <link rel="shortcut icon" type="image/x-icon"  href="favicon.ico">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../karma web/style.css">
+</head>
+<body>
+    <header>
+
+        <nav class="header-nav">
+
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+</button>
+            <!-- logo -->
+            <div class="header-logo">
+                <img src="karma-img/karma-logo.svg" alt="Karma Logo">
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-title"> Meet Karma</a>
+                <ul class="nav-lists">
+                <li class="nav-item"><a href="#">How it Works</a></li>
+                <li class="nav-item"><a href="store.html">Store</a></li>
+                <li class="nav-item"><a href="#">Blog</a></li>
+                <li class="nav-item"><a href="#">Help</a></li>
+                <li class="nav-item"><a href="#">Login</a></li>
+                </ul>
+            </div>  
+        </nav>
+    </header>
+
+    <main>
+        <!-- section 1 -->
+        <section class="hero-container">
+            <div class="hero-wrapper">
+                <h1 class="hero-heading">Introducing Karma</h1>
+                <p class="hero-paragraph">Bring WiFi with you, everywhere you go</p>
+            </div>
+                    <button class="hero-btn">Learn More</button>
+        </section>
+
+        <!-- section 2 -->
+        <section class="features-container">
+            <div class="features-header" data-aos="fade-up">
+                <h3>Everyone needs a little Karma.</h3>
+
+                <!-- card wrapper -->
+                 <div class="card-wrapper">
+                    <!-- card 1 -->
+                     <div class="cards">
+                        <img  class="floating-image" data-aos="fade-up"  src="karma-img/icon-devices.svg" alt="icon-devices"/>
+                        <h4>Internet for all devices</h4>
+                     </div>
+
+                     <!-- card 2 -->
+                     <div class="cards">
+                        <img class="floating-image" data-aos="fade-up" src="karma-img/icon-coffee.svg" alt="icon-coffee"/>
+                        <h4>Boost your productivity</h4>
+                     </div>
+
+                     <!-- card 3 -->
+                     <div class="cards">
+                        <img class="floating-image" data-aos="fade-up" src="karma-img/icon-refill.svg" alt="icon-refill"/>
+                        <h4>Pay as you Go</h4>
+                     </div>
+                 </div>
+            </div>
+        </section>
+
+        <!-- section 3 -->
+         <section class="quotes">
+            <div class="quotes-wrapper" data-aos="fade-up">
+                <div class="quotes-img"><img src="level-2/homepage-feature.png" alt="woman holding a cup"/></div>
+                <div class="quotes-text">
+                    <blockquote>
+                        <span class="quote-mark">“</span>
+                        Wherever I am, I just don't worry about my connection anymore!
+                        <span class="quote-mark">”</span>
+                    </blockquote>
+
+                    <button type="button" class="hero-btn"><a href="store.html">Get Karma today</a></button>
+                </div>
+            </div>
+         </section>
+    </main>
+
+    <!-- footer section -->
+     <footer class="footer">
+        <div class="footer-wrapper">
+            <h3 class="footer-heading">Join us on</h3>
+            <div class="footer-socials">
+                <a href="#"><img src="karma-img/twitter-icon.svg" alt="twitter"/></a>
+                <a href="#"><img src="karma-img/facebook-icon.svg" alt="facebook"/></a>
+                 <a href="#"><img src="karma-img/instagram-icon.svg" alt="instagram"/></a>
+            </div>
+            <p>© Karma Mobility, Inc.</p>
+        </div>
+     </footer>
+
+     <script src="script.js"></script>
+
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+     <script>
+  AOS.init();
+</script>
+</body>
+</html>
